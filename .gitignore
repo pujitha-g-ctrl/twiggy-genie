@@ -1,0 +1,11 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+data/twiggy.db
+data/twiggy.db-wal
+data/twiggy.db-shm

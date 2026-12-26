@@ -1,0 +1,10 @@
+{
+  "name": "Remix Twiggy Genie",
+  "description": "AI-powered food ordering platform built on the official Twiggy Genie dataset with a full Commerce API, remote Streamable HTTP MCP server, backend safety guardrails, and Gemini-powered Genie assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
